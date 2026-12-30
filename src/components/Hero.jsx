@@ -27,7 +27,7 @@ export default function Hero() {
         </p>
         <div className="cta">
           <a
-            className="btn"
+            className="btn hero-wa-btn"
             href={CONTACT.whatsappBase}
             target="_blank"
             rel="noopener noreferrer"
