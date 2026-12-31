@@ -364,6 +364,37 @@ export const CLIENT_LIFECYCLE = [
   { label: 'Later', detail: 'new flavours, new products' },
 ];
 
+export const INCOME_EXAMPLE = {
+  eyebrow: 'Illustrative earning example',
+  title: 'B2B orders growth graph',
+  orders: 15,
+  minOrderValue: '₹2,50,000',
+  totalOrderValue: '₹37,50,000',
+  totalIncome: '₹5,62,500',
+  milestones: [
+    {
+      orders: 15,
+      income: 562500,
+      incomeLabel: '₹5,62,500',
+      orderValue: '₹37,50,000',
+    },
+    {
+      orders: 20,
+      income: 750000,
+      incomeLabel: '₹7,50,000',
+      orderValue: '₹50,00,000',
+    },
+    {
+      orders: 25,
+      income: 937500,
+      incomeLabel: '₹9,37,500',
+      orderValue: '₹62,50,000',
+    },
+  ],
+  // note:
+  // 'Illustrative example based on 15 minimum-value white-label orders (₹2,50,000 each = ₹37,50,000 total order value). Gross example before centre operating expenses (rent, salaries, utilities, travel). Actual income is not guaranteed and depends on sales volume and the signed agreement.',
+};
+
 export const ASSET_PILLARS = [
   {
     title: 'A client network',

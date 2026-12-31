@@ -1874,6 +1874,256 @@ header .hdr-cta {
   font-size: 15px;
 }
 
+.income-card {
+  margin-top: 22px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: clamp(22px, 3.2vw, 36px);
+  box-shadow: 0 8px 28px rgba(34, 38, 31, 0.06);
+}
+
+.income-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px 24px;
+  margin-bottom: 40px;
+}
+
+.income-eyebrow {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--deep);
+  margin-bottom: 4px;
+}
+
+.income-head h3 {
+  font-size: clamp(21px, 2.6vw, 28px);
+  font-weight: 900;
+  font-style: italic;
+  text-transform: uppercase;
+  color: var(--ink);
+  line-height: 1.08;
+}
+
+.income-sub {
+  margin-top: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--soft);
+}
+
+.income-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--soft);
+  white-space: nowrap;
+}
+
+.income-key i {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #5f8c12 0%, #345406 100%);
+  display: inline-block;
+}
+
+/* Executive flat-bottom HTML/CSS column chart */
+.exec-chart {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  column-gap: 16px;
+  row-gap: 12px;
+  align-items: stretch;
+}
+
+.exec-yaxis {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 280px;
+  text-align: right;
+  font-size: 12px;
+  font-weight: 700;
+  color: #6f7865;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.exec-plot {
+  position: relative;
+  height: 280px;
+}
+
+.exec-gridlines {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.exec-gridlines span {
+  display: block;
+  width: 100%;
+  border-top: 1px dashed #dce6c6;
+}
+
+.exec-gridlines span.base {
+  border-top: 2px solid #22261f;
+}
+
+.exec-columns {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 4vw, 56px);
+  height: 100%;
+  padding-inline: clamp(8px, 4vw, 48px);
+}
+
+.exec-col {
+  height: 100%;
+  position: relative;
+}
+
+.exec-bar-area {
+  position: relative;
+  height: 100%;
+  width: 100%;
+}
+
+.exec-val {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: clamp(15px, 2vw, 22px);
+  font-weight: 900;
+  font-style: italic;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+}
+
+.exec-col.tier-3 .exec-val {
+  color: var(--deep);
+}
+
+.exec-bar {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 120px;
+  border-radius: 10px 10px 0 0;
+  transition: filter 0.18s ease, transform 0.18s ease;
+  transform-origin: bottom center;
+}
+
+.exec-col:hover .exec-bar {
+  filter: brightness(1.06);
+  transform: translateX(-50%) scaleY(1.015);
+}
+
+/* Progressive ascending growth color ramp (15 → 20 → 25) */
+.exec-col.tier-1 .exec-bar {
+  background: linear-gradient(180deg, #b9d966 0%, #98be3a 100%);
+}
+
+.exec-col.tier-2 .exec-bar {
+  background: linear-gradient(180deg, #7fb020 0%, #5f8c12 100%);
+}
+
+.exec-col.tier-3 .exec-bar {
+  background: linear-gradient(180deg, #4f780c 0%, #2b4505 100%);
+  box-shadow: 0 10px 24px rgba(43, 69, 5, 0.22);
+}
+
+.exec-xaxis {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 4vw, 56px);
+  padding-inline: clamp(8px, 4vw, 48px);
+}
+
+.exec-xlabel {
+  text-align: center;
+}
+
+.exec-xlabel b {
+  display: block;
+  font-size: clamp(14px, 1.5vw, 17px);
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.exec-xlabel span {
+  display: block;
+  margin-top: 3px;
+  font-size: clamp(11px, 1.2vw, 13px);
+  font-weight: 600;
+  color: var(--soft);
+  white-space: nowrap;
+}
+
+.income-note {
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--soft);
+}
+
+@media (max-width: 600px) {
+  .income-head {
+    margin-bottom: 22px;
+  }
+  .exec-chart {
+    grid-template-columns: 40px minmax(0, 1fr);
+    column-gap: 10px;
+  }
+  .exec-yaxis,
+  .exec-plot {
+    height: 220px;
+  }
+  .exec-yaxis {
+    font-size: 10.5px;
+  }
+  .exec-columns,
+  .exec-xaxis {
+    gap: 12px;
+    padding-inline: 2px;
+  }
+  .exec-val {
+    font-size: 12.5px;
+  }
+  .exec-bar {
+    border-radius: 7px 7px 0 0;
+  }
+  .exec-xlabel b {
+    font-size: 13px;
+  }
+  .exec-xlabel span {
+    font-size: 10.5px;
+    white-space: normal;
+  }
+}
+
 .building-band {
   margin-top: 20px;
   background: var(--dark);
