@@ -108,12 +108,16 @@ export const PRODUCT_CATEGORIES = [
 ];
 
 export const MARKET_STATS = {
-  y2025: 38.8,
-  y2033: 85.0,
-  y2025Label: '$38.8 bn',
-  y2033Label: '$85.0 bn',
+  y2025UsdBn: 38.8,
+  y2033UsdBn: 85.0,
+  fxRateInr: 93.89,
+  y2025Label: '₹3.64',
+  y2033Label: '₹7.98',
+  unitLabel: 'lakh crore',
+  y2025Full: '₹3.64 lakh crore',
+  y2033Full: '₹7.98 lakh crore',
   source:
-    'Source: Grand View Research, India Nutraceuticals Market (2025 estimate, 2033 projection).',
+    'Source: Grand View Research, India Nutraceuticals Market (2025 estimate, 2033 projection). Converted from USD ($38.8 bn / $85.0 bn) at ₹93.89/USD (Dec 2026).',
 };
 
 export const PLANT_CAPABILITIES = [

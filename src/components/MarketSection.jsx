@@ -10,9 +10,9 @@ export default function MarketSection() {
             A growing market <span>needs manufacturers</span>
           </h2>
           <p className="lead">
-            India’s nutraceuticals market is estimated at $38.8 billion in 2025 and
-            projected to reach $85.0 billion by 2033. Behind every new brand,
-            someone has to make the product.
+            India’s nutraceuticals market is estimated at {MARKET_STATS.y2025Full} in
+            2025 and projected to reach {MARKET_STATS.y2033Full} by 2033. Behind
+            every new brand, someone has to make the product.
           </p>
           <div className="market-card">
             <div className="market-copy">
@@ -23,19 +23,29 @@ export default function MarketSection() {
               <p className="source">{MARKET_STATS.source}</p>
             </div>
             <div
-              className="market-bars"
+              className="market-bars-wrap"
               role="img"
-              aria-label="Bar chart showing India nutraceuticals market growing from $38.8 billion in 2025 to $85.0 billion in 2033"
+              aria-label={`Bar chart showing India nutraceuticals market growing from ${MARKET_STATS.y2025Full} in 2025 to ${MARKET_STATS.y2033Full} in 2033`}
             >
-              <div className="m-col">
-                <b className="m-val">{MARKET_STATS.y2025Label}</b>
-                <span className="m-bar m-2025" />
-                <span className="m-yr">2025 estimate</span>
+              <div className="market-bars">
+                <div className="m-col">
+                  <b className="m-val">
+                    {MARKET_STATS.y2025Label}
+                    <span>{MARKET_STATS.unitLabel}</span>
+                  </b>
+                  <span className="m-bar m-2025" />
+                </div>
+                <div className="m-col">
+                  <b className="m-val accent">
+                    {MARKET_STATS.y2033Label}
+                    <span>{MARKET_STATS.unitLabel}</span>
+                  </b>
+                  <span className="m-bar m-2033" />
+                </div>
               </div>
-              <div className="m-col">
-                <b className="m-val accent">{MARKET_STATS.y2033Label}</b>
-                <span className="m-bar m-2033" />
-                <span className="m-yr">2033 projection</span>
+              <div className="market-years">
+                <span>2025 estimate</span>
+                <span>2033 projection</span>
               </div>
             </div>
           </div>
